@@ -1,0 +1,49 @@
+.card {
+    background-color: #2a2a2e; /* Card background */
+    border: 1px solid #555; /* Border for card */
+    border-radius: 8px; /* Rounded corners */
+    padding: 20px;
+    margin: 10px; /* Space between cards */
+    color: white; /* Text color */
+    transition: transform 0.3s;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px); /* Lift effect on hover */
+  }
+  
+  .card-title {
+    display: flex;
+    align-items: center;
+  }
+  
+  .card-title img {
+    width: 30px; /* Icon size */
+    margin-right: 10px;
+  }
+  
+  .card-content {
+    font-size: 36px; /* Larger text for count */
+    font-weight: bold; /* Bold text */
+  }
+  
+  .card-status {
+    display: flex;
+    justify-content: flex-end;
+    font-size: 14px; /* Smaller text for status */
+  }
+  
+  .card-status.negative {
+    color: #e74c3c; /* Red color for negative status */
+  }
+  
+  .card-divider {
+    border-top: 1px solid #555; /* Divider line */
+    margin: 10px 0; /* Space around line */
+  }
+  
+  .update-date {
+    font-size: 12px; /* Smaller text for update date */
+    color: #aaa; /* Light color for date */
+  }
+  

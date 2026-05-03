@@ -1,0 +1,16 @@
+@font-face {
+    font-display: swap;
+    font-style: normal;
+    src: url("/fonts/LexendLight.ttf");
+    font-family: "Lexend";
+    font-weight: 300;
+  }
+  
+  @font-face {
+    font-display: swap;
+    font-style: normal;
+    src: url("/fonts/LexendSemiBold.ttf");
+    font-family: "Lexend";
+    font-weight: 600;
+  }
+  

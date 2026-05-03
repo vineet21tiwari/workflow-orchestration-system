@@ -1,0 +1,47 @@
+.sidebar {
+  background-color: #202020;
+  color: white;
+  padding: 20px;
+  width: 250px;
+  height: 100vh;
+  position: fixed;
+}
+
+.logo {
+  width: 100px;
+  margin-bottom: 20px;
+}
+
+.menu-list {
+  list-style: none;
+  padding: 0;
+}
+
+.menu-list li {
+  margin-bottom: 15px;
+}
+
+.menu-list li a {
+  color: white;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+.menu-list li img {
+  width: 20px;
+  margin-right: 10px;
+}
+
+.dropdown-menu {
+  margin-left: 20px;
+  margin-top: 5px;
+}
+
+.dropdown-menu li {
+  margin-bottom: 10px;
+}
+
+.dropdown.open > a {
+  background-color: #333;
+}

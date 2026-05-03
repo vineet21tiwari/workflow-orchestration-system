@@ -1,0 +1,70 @@
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #16151c;
+    padding: 15px 20px;
+    position: relative; /* Necessary for dropdown positioning */
+    z-index: 10; /* Bring it above other elements */
+  }
+  
+  .navbar-title {
+    color: white;
+    font-size: 24px;
+  }
+  
+  .navbar-right {
+    display: flex;
+    align-items: center;
+  }
+  
+  .bell-icon {
+    font-size: 24px;
+    color: white;
+    margin-right: 20px;
+    cursor: pointer;
+  }
+  
+  .profile-section {
+    display: flex;
+    align-items: center;
+    position: relative;
+  }
+  
+  .profile-pic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+  }
+  
+  .profile-name, .profile-role {
+    color: white;
+  }
+  
+  .dropdown-menu {
+    position: absolute;
+    top: 50px; /* Adjust based on your layout */
+    right: 0;
+    background-color: #333;
+    border-radius: 5px;
+    overflow: hidden;
+    z-index: 20; /* Ensure it appears above other elements */
+  }
+  
+  .dropdown-menu ul {
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+  }
+  
+  .dropdown-menu ul li {
+    padding: 10px;
+    cursor: pointer;
+    color: white;
+  }
+  
+  .dropdown-menu ul li:hover {
+    background-color: #444;
+  }
+  

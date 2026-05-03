@@ -1,0 +1,22 @@
+.attendance-table-container {
+    margin: 20px;
+    overflow-x: auto;
+  }
+  
+  .attendance-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .attendance-table th,
+  .attendance-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ccc; /* Light border */
+  }
+  
+  .attendance-table th {
+    background-color: #f4931d; /* Orange background for header */
+    color: white; /* White text for header */
+  }
+  

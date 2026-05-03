@@ -1,0 +1,26 @@
+.date-picker {
+    display: flex;
+    align-items: center;
+    margin-top: 10px; /* Adjust margin for spacing */
+  }
+  
+  .date-arrow {
+    background-color: grey; /* Grey background */
+    border: none;
+    color: white;
+    font-size: 16px; /* Adjust size for arrows */
+    cursor: pointer;
+    padding: 5px; /* Padding for better touch targets */
+  }
+  
+  .selected-date {
+    margin: 0 10px;
+    color: #f4931d; /* Highlighted date color */
+    font-size: 16px;
+  }
+  
+  .calendar {
+    position: absolute;
+    z-index: 100; /* Ensure it appears above other elements */
+  }
+  

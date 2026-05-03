@@ -1,0 +1,29 @@
+.employee-list-container {
+    margin: 20px;
+  }
+  
+  .employee-list-container h1 {
+    margin-bottom: 20px;
+  }
+  
+  .employee-list-container table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .employee-list-container th,
+  .employee-list-container td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ccc;
+  }
+  
+  .employee-list-container th {
+    background-color: #f4931d; /* Orange background for header */
+    color: white; /* White text for header */
+  }
+  
+  .employee-list-container button {
+    margin-right: 10px;
+  }
+  

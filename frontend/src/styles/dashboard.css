@@ -1,0 +1,12 @@
+.attendance-table-container {
+    margin-top: 20px; /* Add margin for spacing */
+  }
+  
+  .overview-cards {
+    background-color: #1e1e2f; /* Background color for the overview section */
+    padding: 15px;
+    border-radius: 5px; /* Rounded corners */
+    color: white; /* Text color */
+    margin-top: 10px; /* Space above */
+  }
+  
